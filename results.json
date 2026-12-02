@@ -1498,5 +1498,17 @@
     },
     "prompted": true,
     "size": 1.0
+  },
+  "Welthus-Harness (deepseek-chat)": {
+    "link": "https://github.com/welthusai/welthus-harness",
+    "open-data": "NONE",
+    "pass@1": {
+      "humaneval": 96.3,
+      "humaneval+": 92.7,
+      "mbpp": 95.8,
+      "mbpp+": 79.4
+    },
+    "prompted": true,
+    "size": null
   }
 }
