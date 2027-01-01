@@ -1498,5 +1498,17 @@
     },
     "prompted": true,
     "size": 1.0
+  },
+  "AMOS-Lintel-v8.12.0": {
+    "link": "https://www.amoslabs.com/lintel/benchmarks",
+    "open-data": "NONE",
+    "pass@1": {
+      "humaneval": 93.3,
+      "humaneval+": 89.6,
+      "mbpp": 91.8,
+      "mbpp+": 78.0
+    },
+    "prompted": true,
+    "size": null
   }
 }
